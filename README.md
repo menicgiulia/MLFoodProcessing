@@ -1,8 +1,10 @@
 <p align="justify">
   
 # MLFoodProcessing
+
+**Updated Training Data and Code**: [FoodProX-FPro-Score-Generation](https://github.com/menicgiulia/FoodProX-FPro-Score-Generation)
   
-**Paper**: Machine Learning Prediction of the Degree of Food Processing
+**Original Paper**: Machine Learning Prediction of the Degree of Food Processing
 
 **Authors**: G. Menichetti, B. Ravandi, D. Mozaffarian, A-L. Barabasi
 
