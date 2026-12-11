@@ -3,6 +3,8 @@
 # MLFoodProcessing
 
 **Updated Training Data and Code**: [FoodProX-FPro-Score-Generation](https://github.com/menicgiulia/FoodProX-FPro-Score-Generation)
+
+**EWAS Workflow**: [FoodProX-NHANES-EWAS-Reproduction](https://github.com/menicgiulia/FoodProX-NHANES-EWAS-Reproduction)
   
 **Original Paper**: Machine Learning Prediction of the Degree of Food Processing
 
